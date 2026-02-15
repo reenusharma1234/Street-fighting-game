@@ -1,59 +1,91 @@
-# Project Title: Street Fighter Clone Made in Python
+🥊 Street Fighter Game – 2D Fighting Project
 
-## 1. Project Description:
+A 2D arcade-style fighting game inspired by classic street combat games.
+This project focuses on character movement, combat mechanics, health systems, and real-time gameplay logic.
 
+Designed as a fun and interactive way to explore game development concepts.
 
-This project is a Clone of the Street Fighter Game. It has been developed in Python programming language, using the Pygame library.
+---
 
+🎮 Game Features
 
-## 2. Tech Stack:
+🕹️ Player vs Player / Player vs AI mode
 
-- Python 3
-- Pygame
+🥊 Punch, kick, and special attack moves
 
-URL: [https://www.pygame.org/news ](https://www.pygame.org/news)
+❤️ Health bar system
 
+🎯 Collision detection
 
-## 3. Installing:
+🎵 Background music & sound effects
 
-1. Clone the git repo
+🏆 Win/Lose screen
 
-```
-https://github.com/russs123/brawler_tut.git
-```
+---
 
-2. Open project folder
+⚙️ Gameplay Mechanics
 
-3. Explore
+Smooth character movement
 
-4. Open main.py and run
+Attack animations
 
-5. Play the game
+Damage calculation system
 
-Enjoy 😎
+Round-based fighting logic
 
+Keyboard-controlled actions
 
-## 4. Contributing:
+---
 
-Pull requests are welcome. 
+🛠️ Technologies Used
 
-For major changes, please open an issue first to discuss what you would like to change with project owner (Coding With Russ).
+(Edit according to your project)
 
+Language: Python / Java / C++ / Unity
 
-## 5. Screen Recording:
+Libraries / Engine:
 
-https://user-images.githubusercontent.com/15172744/190894691-c52ac22d-b76c-4890-9057-98eed66683a9.mp4
+Pygame (if Python)
 
+---
 
-## 6. Created By:
+🚀 How to Run
 
-Name: Coding With Russ
+Example (Python + Pygame):
 
-Project Name: Street Fighter Style Fighting Game in Python using Pygame - Complete Tutorial
+pip install pygame
+python main.py
 
-Youtube: https://www.youtube.com/watch?v=s5bd9KMSSW4
+---
 
-Github: https://github.com/russs123/brawler_tut
+📂 Project Structure
+street-fighter-game/
+│
+├── main.py
+├── player.py
+├── assets/
+├── sounds/
+└── README.md
 
+---
 
+🎯 Learning Outcomes
 
+Game loop implementation
+
+Event handling
+
+Animation logic
+
+Collision detection
+
+Object-Oriented Programming
+
+---
+
+👩‍💻 Developer
+
+Reenu Sharma
+Game Development Enthusiast | Python Programmer
+
+Exploring interactive systems through game logic and creative coding.
